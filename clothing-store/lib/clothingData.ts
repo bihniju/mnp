@@ -12,6 +12,13 @@ export interface ClothingItemData {
 }
 
 export const clothingDatabase: Record<string, ClothingItemData> = {
+    'sweater-gray': {
+        id: 'sweater-gray',
+        name: 'Gray Sweater',
+        slot: 'top',
+        modelPath: '/models/clothes/sweater.glb',
+        animationOrigin: new THREE.Vector3(0, 2, 1) // Starts above and in front
+    },
     'tshirt-red': {
         id: 'tshirt-red',
         name: 'Red T-Shirt',
